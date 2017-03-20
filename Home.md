@@ -13,7 +13,7 @@
 ```
 
 ### Override Style Sheet
-```css
+```
 <.qiita.com>
 .teamItems_element_stats .teamItems_element_count:nth-child(2),
 .teamRecordList_listElement_lgtmsCount {
