@@ -28,7 +28,6 @@
 #### Paste Monta Selectors
 ```
 <.qiita.com>
-.teamArticle_header_action:nth-child(1)
 .teamArticle_header_count
 .reaction_contents
 .teamSidebarContainer_likesSection_list
