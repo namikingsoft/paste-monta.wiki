@@ -1,5 +1,20 @@
 # Setting Example
 
+## GitHub
+
+### Paste Monta Selectors
+```
+<github.com>
+.social-count
+```
+
+### Override Style Sheet
+```
+<github.com>
+.pinned-repo-meta.muted-link,
+.muted-link.tooltipped.tooltipped-s { display: none; }
+```
+
 ## Qiita::Team
 
 ### Paste Monta Selectors
