@@ -1,4 +1,5 @@
 # Setting Example
+<img width="496" alt="2017-03-21 1 25 29" src="https://cloud.githubusercontent.com/assets/3187220/24109906/6ee62aa0-0dd5-11e7-9aa0-b18e71e44ad6.png">
 
 ## GitHub
 
