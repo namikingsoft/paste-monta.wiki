@@ -3,6 +3,8 @@
 
 ## GitHub
 
+### Hide Star
+
 #### Paste Monta Selectors
 ```
 <github.com>
@@ -17,7 +19,24 @@
 .social-count { width: 50px; }
 ```
 
+### Hide Reaction
+
+#### Paste Monta Selectors
+```
+<github.com>
+.comment-reactions
+```
+
+#### Override Style Sheet
+```
+<github.com>
+.comment-reactions { height: 37px; }
+.reaction-popover-container { display: none; }
+```
+
 ## Twitter
+
+### Hide Reaction
 
 #### Paste Monta Selectors
 ```
@@ -26,6 +45,8 @@
 ```
 
 ## Qiita::Team
+
+### Hide Reaction
 
 #### Paste Monta Selectors
 ```
