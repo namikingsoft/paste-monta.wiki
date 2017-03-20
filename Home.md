@@ -19,7 +19,7 @@
 
 ### Paste Monta Selectors
 ```
-<.twitter.com>
+<twitter.com>
 .ProfileTweet-actionList
 ```
 
