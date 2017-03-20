@@ -15,6 +15,14 @@
 .muted-link.tooltipped.tooltipped-s { display: none; }
 ```
 
+## Twitter
+
+### Paste Monta Selectors
+```
+<.twitter.com>
+.ProfileTweet-actionList
+```
+
 ## Qiita::Team
 
 ### Paste Monta Selectors
