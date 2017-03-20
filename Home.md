@@ -2,13 +2,13 @@
 
 ## GitHub
 
-### Paste Monta Selectors
+#### Paste Monta Selectors
 ```
 <github.com>
 .social-count
 ```
 
-### Override Style Sheet
+#### Override Style Sheet
 ```
 <github.com>
 .pinned-repo-meta.muted-link,
@@ -17,7 +17,7 @@
 
 ## Twitter
 
-### Paste Monta Selectors
+#### Paste Monta Selectors
 ```
 <twitter.com>
 .ProfileTweet-actionList
@@ -25,7 +25,7 @@
 
 ## Qiita::Team
 
-### Paste Monta Selectors
+#### Paste Monta Selectors
 ```
 <.qiita.com>
 .teamArticle_header_action:nth-child(1)
@@ -35,7 +35,7 @@
 .teamSidebarContainer_likesUsers
 ```
 
-### Override Style Sheet
+#### Override Style Sheet
 ```
 <.qiita.com>
 .teamItems_element_stats .teamItems_element_count:nth-child(2),
