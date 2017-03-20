@@ -36,8 +36,6 @@
 
 ## Twitter
 
-### Hide Reaction
-
 #### Paste Monta Selectors
 ```
 <twitter.com>
@@ -45,8 +43,6 @@
 ```
 
 ## Qiita::Team
-
-### Hide Reaction
 
 #### Paste Monta Selectors
 ```
