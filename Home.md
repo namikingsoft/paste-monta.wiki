@@ -16,7 +16,7 @@
 <github.com>
 .pinned-repo-meta.muted-link,
 .muted-link.tooltipped.tooltipped-s { display: none; }
-.social-count { width: 50px; }
+.social-count { width: 60px; }
 ```
 
 ### Hide Reaction
