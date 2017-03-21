@@ -31,7 +31,7 @@
 ```
 <github.com>
 .comment-reactions { height: 37px; }
-.reaction-popover-container { display: none; }
+.comment-reactions .reaction-popover-container { display: none; }
 ```
 
 ## Twitter
