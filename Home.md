@@ -64,3 +64,14 @@
   display: inline-block; min-width: 50px;
 }
 ```
+
+## Slack
+
+### Display reaction on hover
+
+#### Override Style Sheet
+```
+<.slack.com>
+.rxn_panel { display: none; }
+.message_content:hover .rxn_panel { display: block; }
+```
