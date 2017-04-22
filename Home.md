@@ -67,7 +67,7 @@
 
 ## Slack
 
-### Display reaction on hover
+### Display reaction on click
 
 #### Override Style Sheet
 ```
