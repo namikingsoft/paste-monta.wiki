@@ -38,7 +38,10 @@
 #### Paste Monta Selectors
 ```
 <twitter.com>
-.ProfileTweet-actionList
+.count.new-count { display: none !important; }
+.ProfileTweet-actionList .IconTextContainer {
+  display: none !important;
+}
 ```
 
 ## Qiita::Team
