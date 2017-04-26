@@ -76,6 +76,6 @@
 ```
 <.slack.com>
 .rxn_panel { display: none; }
-.rxn_panel:hover { display: block; }
+.rxn_panel:hover,
 .message_content:active .rxn_panel { display: block; }
 ```
