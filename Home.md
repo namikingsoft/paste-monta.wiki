@@ -78,10 +78,10 @@
 .rxn_panel {
   display: none;
   position: absolute;
-  top: 0;
-  left: 100;
+  top: -25px;
+  left: 70px;
   width: 100%;
-  height: 100%;
+  height: 32px;
 }
 .rxn_panel .rxn { background-color: #fff; }
 .rxn_panel:hover,
