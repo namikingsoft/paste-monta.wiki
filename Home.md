@@ -75,7 +75,16 @@
 #### Override Style Sheet
 ```
 <.slack.com>
-.rxn_panel { display: none; }
+.rxn_panel {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100;
+  width: 100%;
+  height: 100%;
+}
+.rxn_panel .rxn { background-color: #fff; }
 .rxn_panel:hover,
 .message_content:active .rxn_panel { display: block; }
+.reply_bar { z-index: 1234; }
 ```
