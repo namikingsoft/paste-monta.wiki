@@ -82,6 +82,7 @@
   left: 70px;
   width: 100%;
   height: 36px;
+  z-index: 1234;
 }
 .rxn_panel .rxn { background-color: #fff; }
 .rxn_panel:hover,
