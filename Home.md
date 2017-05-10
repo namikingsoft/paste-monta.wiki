@@ -79,7 +79,7 @@
   display: none;
   position: absolute;
   top: -25px;
-  left: 70px;
+  left: 0;
   width: 100%;
   height: 36px;
   z-index: 2;
@@ -89,5 +89,6 @@
 }
 .rxn_panel:hover,
 .message_content:active .rxn_panel { display: block; }
+.message_content { position: relative; }
 .reply_bar { z-index: 1; }
 ```
