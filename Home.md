@@ -82,10 +82,12 @@
   left: 70px;
   width: 100%;
   height: 36px;
-  z-index: 1234;
+  z-index: 2;
 }
-.rxn_panel .rxn { background-color: #fff; }
+.rxn_panel .rxn {
+  background-color: #fff;
+}
 .rxn_panel:hover,
 .message_content:active .rxn_panel { display: block; }
-.reply_bar { z-index: 1234; }
+.reply_bar { z-index: 1; }
 ```
