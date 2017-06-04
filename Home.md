@@ -14,7 +14,8 @@
 #### Override Style Sheet
 ```
 <github.com>
-.pinned-repo-meta.muted-link { display: none; }
+.pinned-repo-meta.muted-link,
+.muted-link { display: none; }
 .social-count { width: 65px; }
 ```
 
