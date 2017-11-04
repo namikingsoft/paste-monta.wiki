@@ -39,8 +39,9 @@
 #### Paste Monta Selectors
 ```
 <twitter.com>
-.count.new-count { display: none !important; }
-.ProfileTweet-actionList .IconTextContainer {
+.count.new-count,
+.wtf-module.js-wtf-module,
+.ProfileTweet-actionCount {
   display: none !important;
 }
 ```
