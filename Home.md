@@ -60,14 +60,12 @@
 #### Override Style Sheet
 ```
 <.qiita.com>
-.reaction_contents { min-height: 80px !important; }
 .teamItems_element_stats .teamItems_element_count:nth-child(2),
-.teamRecordList_listElement_lgtmsCount {
-  display: none;
-}
-.teamArticle_header_action:nth-child(1) .teamArticle_header_count {
-  display: inline-block; min-width: 50px;
-}
+.teamRecordList_listElement_lgtmsCount { display: none; }
+.teamArticle_header_action:nth-child(1) .teamArticle_header_count,
+.teamArticle_header_action:nth-child(2) .teamArticle_header_count
+ { display: inline-block; min-width: 50px; }
+.reaction_contents { min-height: 80px !important; }
 ```
 
 ## Slack
