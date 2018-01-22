@@ -83,4 +83,21 @@
 }
 .c-reaction_bar:hover,
 .c-message__content:active .c-reaction_bar { display: block; }
+
+.rxn_panel {
+  display: none;
+  position: absolute;
+  top: -25px;
+  left: 0;
+  width: 100%;
+  height: 36px;
+  z-index: 2;
+}
+.rxn_panel .rxn {
+  background-color: #fff;
+}
+.rxn_panel:hover,
+.message_content:active .rxn_panel { display: block; }
+.message_content { position: relative; }
+.reply_bar { z-index: 1; }
 ```
