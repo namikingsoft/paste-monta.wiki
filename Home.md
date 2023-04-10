@@ -24,6 +24,7 @@
 #### Paste Monta Selectors
 ```
 <github.com>
+.pr-review-reactions
 .edit-comment-hide [class="d-flex"]
 ```
 
