@@ -24,7 +24,7 @@
 #### Paste Monta Selectors
 ```
 <github.com>
-.comment-reactions
+.edit-comment-hide [class="d-flex"]
 ```
 
 #### Override Style Sheet
